@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+.next/
+out/
+*.tsbuildinfo
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# macOS system files
+.DS_Store
+
+# Test coverage
+coverage/
+
+# Logs
+*.log
