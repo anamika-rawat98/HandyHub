@@ -1,14 +1,11 @@
-export const typeDefs = `#graphql
-type Health {
-service: String!
-status: String!
-}
+import { healthTypeDefs } from "./health/health.typeDefs.js";
+import { categoryTypeDefs } from "./category/category.typeDefs.js";
+import { subcategoryTypeDefs } from "./subcategory/subcategory.typedefs.js";
+import { providerTypeDefs } from "./provider/provider.typeDefs.js";
 
-type Query {
-health: Health!
-providerHealth: Health!
-aiHealth: Health!
-}
-`;
-
-
+export const typeDefs = [
+  healthTypeDefs,
+  categoryTypeDefs,
+  subcategoryTypeDefs,
+  providerTypeDefs,
+];

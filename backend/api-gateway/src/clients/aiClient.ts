@@ -1,8 +1,8 @@
-import axios from 'axios';
+import { createClient } from "./createClient.js";
 
-const aiClient = axios.create({
-  baseURL: process.env.AI_SERVICE_URL || "http://localhost:4002",
-  timeout: 30000
-});
+const aiClient = createClient(
+  process.env.AI_SERVICE_URL || "http://localhost:4002",
+  30000,
+);
 
 export default aiClient;

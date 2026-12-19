@@ -14,7 +14,7 @@ const doc = {
 };
 
 const outputFile = "./swagger-output.json";
-const endpointsFiles = ["./src/index.ts"];
+const endpointsFiles = ["./src/app.ts"];
 
 await swaggerAutogen({ openapi: "3.0.0" })(
     outputFile, 

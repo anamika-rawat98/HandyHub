@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 220" fill="none">
+  <circle cx="344" cy="67" r="40" fill="#ffc16e"/>
+  <path fill="#c0e4d5" d="M0 220Q80 130 225 163T460 113V220Z"/>
+  <path fill="#87c7ae" d="M75 220Q180 160 280 180T460 146V220Z"/>
+  <g stroke="#18594c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <path fill="#fff8eb" d="M145 196V111L215 49L281 109H360V196Z"/>
+    <path fill="#f8b570" d="M286 77V43H309V77Z"/>
+    <path fill="#327b6b" d="M213 48H321L372 113H278Z"/>
+    <path fill="#fd9862" d="M131 111L214 34L295 111L284 121L214 56L142 121Z"/>
+    <path fill="#acdacf" d="M165 134H193V166H165ZM298 134H339V166H298ZM318 134V166M298 150H339"/>
+    <path fill="#fd9862" d="M218 196V133H256V196Z"/>
+    <path d="M245 165H246"/>
+    <circle cx="214" cy="96" r="13" fill="#acdacf"/>
+    <path fill="#5da98b" d="M102 171C51 171 77 77 102 77S154 171 102 171ZM402 166C360 166 381 57 402 57S448 166 402 166Z"/>
+    <path d="M102 196V125M102 150L90 138M402 196V111M402 143L415 130"/>
+    <path fill="#327b6b" d="M113 196Q121 163 143 177Q177 161 187 196ZM319 196Q324 174 343 180Q367 151 387 196Z"/>
+    <path d="M63 196H432"/>
+  </g>
+</svg>

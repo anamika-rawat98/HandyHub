@@ -1,20 +1,13 @@
-import aiClient from '../clients/aiClient.js';
-import providerClient from '../clients/providerClient.js';
+import { healthResolvers } from "./health/health.resolver.js";
+import { categoryResolver } from "./category/category.resolver.js";
+import { subcategoryResolver } from "./subcategory/subcategory.resolver.js";
+import { providerResolver } from "./provider/provider.resolver.js";
+
 export const resolvers = {
   Query: {
-    health: () => {
-      return {
-        service: "API Gateway",
-        status: "healthy",
-      };
-    },
-    providerHealth: async () => {
-        let res = await providerClient.get('/api/health');
-        return res.data;
-    },
-    aiHealth: async () => {
-        let res = await aiClient.get("/api/health");
-        return res.data;
-    }
+    ...healthResolvers.Query,
+    ...categoryResolver.Query,
+    ...subcategoryResolver.Query,
+    ...providerResolver.Query,
   },
 };
